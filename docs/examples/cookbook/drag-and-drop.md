@@ -542,7 +542,7 @@ Now, the destinations for these entries can be created. To help decide where to
 drop items later, the `dropAction` tracks which destination the mouse is hovered
 over.
 
-The destinations' position and background color are dependant on their source `listName`.
+The destinations' position and background color are dependent on their source `listName`.
 
 ```Lua
 local dropAction = scope:Value(nil)
